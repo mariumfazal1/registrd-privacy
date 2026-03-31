@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrd - Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a1a; background: #fafafa; line-height: 1.7; }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
+    .subtitle { color: #6b7280; font-size: 14px; margin-bottom: 40px; }
+    h2 { font-size: 18px; font-weight: 600; margin: 32px 0 12px; color: #111; }
+    p, li { font-size: 15px; color: #374151; margin-bottom: 12px; }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    li { margin-bottom: 6px; }
+    .highlight { background: #f0fdf4; border-left: 3px solid #16a34a; padding: 16px 20px; border-radius: 6px; margin: 24px 0; }
+    .highlight p { color: #15803d; font-weight: 600; margin: 0; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #e5e7eb; }
+    th { background: #f9fafb; color: #6b7280; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e5e7eb; color: #9ca3af; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Registrd Chrome Extension &middot; Effective March 31, 2026</p>
+
+    <h2>Overview</h2>
+    <p>Registrd is a Chrome browser extension that helps students at the University of Texas at Dallas plan their coursework. It reads degree audit data from UTD's Galaxy/PeopleSoft system, displays grade distributions, and provides links to Rate My Professors.</p>
+
+    <div class="highlight">
+      <p>We do not collect, store, or sell any personal data. All data stays entirely on your device.</p>
+    </div>
+
+    <h2>What the Extension Accesses</h2>
+    <ul>
+      <li>Degree audit data from UTD's Galaxy system when you are logged in and viewing your own audit</li>
+      <li>Course catalog information from catalog.utdallas.edu and coursebook.utdallas.edu</li>
+      <li>Grade distribution data from public sources</li>
+      <li>Professor ratings via links to ratemyprofessors.com</li>
+    </ul>
+
+    <h2>Where Your Data Is Stored</h2>
+    <p>All data processed by Registrd stays entirely on your device:</p>
+    <ul>
+      <li>Parsed degree audit information is stored in your browser's local storage (<code>chrome.storage.local</code>)</li>
+      <li>No data is transmitted to any external server owned or operated by Registrd</li>
+      <li>No analytics, tracking, or telemetry is collected</li>
+      <li>No cookies are set by the Extension</li>
+    </ul>
+
+    <h2>What We Do Not Do</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect any personally identifiable information (PII)</li>
+      <li>We do <strong>not</strong> store your university credentials or login information</li>
+      <li>We do <strong>not</strong> send your academic records to any third party</li>
+      <li>We do <strong>not</strong> sell, share, or monetize any user data</li>
+      <li>We do <strong>not</strong> use analytics services (no Google Analytics, no Mixpanel, etc.)</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>The Extension makes requests to the following third-party domains solely to display publicly available course information:</p>
+    <table>
+      <thead>
+        <tr><th>Domain</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>catalog.utdallas.edu</td><td>Course catalog and prerequisite data</td></tr>
+        <tr><td>coursebook.utdallas.edu</td><td>Course search and section info</td></tr>
+        <tr><td>api.utgradesplus.com</td><td>Public grade distribution data</td></tr>
+        <tr><td>ratemyprofessors.com</td><td>Professor rating links</td></tr>
+        <tr><td>dacs-prd.utshare.utsystem.edu</td><td>Your own degree audit (requires your UTD login)</td></tr>
+      </tbody>
+    </table>
+    <p>These requests are made directly from your browser. Registrd does not proxy, intercept, or log any of this traffic.</p>
+
+    <h2>Permissions</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Why It's Needed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>activeTab / tabs</td><td>Detect when you are on a supported university page</td></tr>
+        <tr><td>storage</td><td>Save parsed audit data and preferences locally on your device</td></tr>
+        <tr><td>scripting</td><td>Inject course helper UI into supported university pages</td></tr>
+        <tr><td>Host permissions</td><td>Fetch public course data from the domains listed above</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Data Retention</h2>
+    <p>Since all data is stored locally in your browser, you have full control. To clear your data, uninstall the Extension or clear your browser's extension storage. There is no remote data to request deletion of, because we never collect it.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Registrd does not knowingly collect information from children under 13. The Extension is intended for university students.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we update this Privacy Policy, the revised version will be posted at this URL with an updated effective date. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this Privacy Policy, please open an issue on our <a href="https://github.com/mariumfazal1/enrolld/issues">GitHub repository</a>.</p>
+
+    <div class="footer">
+      &copy; 2026 Registrd. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
